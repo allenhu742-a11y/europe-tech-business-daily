@@ -1,6 +1,6 @@
 # 欧洲科技商业日报
 
-公开访问的中文静态日报网站，使用 GitHub Pages 托管。
+公开访问的中英文双语静态日报网站，使用 GitHub Pages 托管。
 
 ## 网站与数据
 - 网站：https://allenhu742-a11y.github.io/europe-tech-business-daily/
