@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T07:51:44.000Z",
+  "updated_at": "2026-12-14T07:55:10.000Z",
   "editions": [
     {
       "date": "2026-12-14",
@@ -20,8 +20,8 @@
           "watch_signal": "观察OpenAI是否公开设备名称、形态、上市时间和欧洲认证；上海子公司的实际业务范围是否扩大；立讯精密与歌尔股份是否确认项目；美国本土制造比例是否有量化目标；以及产品是否依赖持续云端订阅、手机配对或独立蜂窝连接。",
           "source_name": "Reuters",
           "source_url": "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
-          "secondary_source_name": "The Information（Reuters援引）",
-          "secondary_source_url": "https://www.theinformation.com/",
+          "secondary_source_name": "The Information",
+          "secondary_source_url": "https://www.theinformation.com/articles/openai-raids-apple-hardware-talent-manufacturing-partners",
           "image_url": null,
           "image_alt": null,
           "image_caption": null,
