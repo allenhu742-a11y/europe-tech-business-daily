@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:47:00.000Z",
+  "updated_at": "2026-12-29T07:50:00.000Z",
   "editions": [
     {
       "date": "2026-12-29",
@@ -35,16 +35,16 @@
           "watch_signal_en": "Track further FCA rules, bank restrictions on agent access, platform permission controls and interaction between the EU AI Act, PSD3/PSR and financial-services rules."
         },
         {
-          "category": "全球银行／数字服务韧性",
-          "published_at": "2026-12-28",
-          "title": "渣打本月第二次遭遇跨市场网银故障：银行称此次并非网络攻击",
-          "summary": "Reuters于12月29日报道，渣打银行12月28日在新加坡、香港、马来西亚和肯尼亚等市场出现网上及手机银行服务中断，部分服务随后恢复。新加坡金管局表示银行告知此次中断并非网络安全事件，也与12月早些时候的故障无关；监管机构正与银行核查原因。",
-          "key_takeaway": "金融服务连续性风险不只来自网络攻击，系统变更、第三方依赖和跨市场技术故障同样会损害客户信任并触发监管审查。",
-          "industry_analysis": "银行数字化越深入，核心平台、身份验证、移动应用和外包服务之间的依赖越复杂。运营韧性与网络安全需要共同治理。",
-          "europe_impact": "欧洲银行和支付机构需关注跨境服务可用性、故障通报和客户补救；手机厂商及应用生态应确保银行App兼容性、系统更新和安全组件支持。",
-          "watch_signal": "观察渣打根因调查、监管后续措施、是否涉及供应商或变更管理，以及欧洲银行在DORA框架下对重大ICT事件的报告和测试。",
-          "source_name": "Reuters",
-          "source_url": "https://www.reuters.com/world/asia-pacific/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-2026-12-28/",
+          "category": "欧洲智能手机市场／内存成本与促销策略",
+          "published_at": "2026-12-23",
+          "title": "欧洲黑色星期五智能手机销量同比下滑16%：内存成本上涨压缩折扣空间",
+          "summary": "Counterpoint Research于12月23日发布的Smartphone Weekly Sales Tracker显示，2026年黑色星期五及网络星期一两周（11月22日至12月5日）欧洲智能手机销量同比下降16%，较促销前两周的11%跌幅进一步扩大。第48周销量环比增长7%，但促销结束后第49周又环比下降4%。东欧同比下降24%，西欧下降约11%。西欧主要品牌中只有Apple实现同比增长，iPhone 18 Pro和Pro Max成为黑色星期五周销量前两名；Samsung把促销重点转向Galaxy S26系列，而HONOR和OPPO未能获得上年同期相近的促销拉动。",
+          "key_takeaway": "黑色星期五促销未能扭转欧洲手机市场下滑；内存成本上涨正在压缩厂商折扣空间，并把促销资源推向高端机型。",
+          "industry_analysis": "市场竞争从广泛降价转向更精细的机型与价位段投放。Apple凭借高端产品组合在西欧逆势增长，Samsung将折扣集中于旗舰系列；HONOR和OPPO等品牌受成本上升制约，难以复制上一年的促销增量。Counterpoint预计内存成本至少到2027年年中才可能趋稳，低价位段将继续承压。",
+          "europe_impact": "Counterpoint预计欧洲智能手机出货量2026年下降14%、2027年再下降3%。东欧跌幅明显大于西欧，意味着波兰、罗马尼亚等价格敏感市场的入门和预算机型、运营商补贴及零售促销更容易受到挤压。欧洲渠道规划需要更谨慎地控制低端库存，并评估以旧换新、分期和重点机型促销对销量的支撑作用。",
+          "watch_signal": "观察2027年上半年DRAM与NAND合约价格、厂商是否继续缩减低价机型、旗舰促销强度，以及东欧与西欧在品牌份额和渠道库存上的分化。",
+          "source_name": "Counterpoint Research",
+          "source_url": "https://counterpointresearch.com/en/insights/iphone-18-pro-and-pro-max-top-western-europes-black-friday",
           "secondary_source_name": null,
           "secondary_source_url": null,
           "image_url": null,
@@ -52,12 +52,12 @@
           "image_caption": null,
           "image_source_name": null,
           "image_source_url": null,
-          "title_en": "Standard Chartered suffers a second online-banking outage this month; bank says incident was not cyber-related",
-          "summary_en": "Reuters reported on 29 December that Standard Chartered experienced online and mobile banking disruptions on 28 December across Singapore, Hong Kong, Malaysia and Kenya, with some services later restored. Singapore's central bank said the bank informed it that the disruption was not cybersecurity-related and was unrelated to an earlier incident in December.",
-          "key_takeaway_en": "Operational continuity risks do not arise only from cyberattacks. System changes, third-party dependencies and cross-market failures can damage customer trust and trigger regulatory scrutiny.",
-          "industry_analysis_en": "As banks digitise more services, dependencies among core platforms, identity systems, mobile apps and outsourced providers become more complex. Operational resilience and cybersecurity need joint governance.",
-          "europe_impact_en": "European banks and payment providers should monitor cross-border availability, incident disclosure and customer remediation. Device makers should maintain banking-app compatibility and secure system updates.",
-          "watch_signal_en": "Track the root-cause investigation, regulatory follow-up, possible supplier or change-management issues and DORA reporting and testing."
+          "title_en": "European Black Friday smartphone sales fall 16% year on year as memory costs squeeze promotions",
+          "summary_en": "Counterpoint Research's Smartphone Weekly Sales Tracker, published on 23 December, shows European smartphone sales fell 16% year on year across the 2026 Black Friday and Cyber Monday weeks (22 November to 5 December), widening from an 11% decline in the preceding two weeks. Sales rose 7% week on week in Week 48, but fell 4% in Week 49 after promotions ended. Eastern Europe declined 24% year on year and Western Europe about 11%. Apple was the only major brand to grow in Western Europe; the iPhone 18 Pro and Pro Max were the two best-selling models during Black Friday week. Samsung shifted promotions towards the Galaxy S26 series, while HONOR and OPPO saw little of the uplift they achieved a year earlier.",
+          "key_takeaway_en": "Black Friday promotions failed to reverse Europe's smartphone-market decline. Higher memory costs are reducing OEMs' discounting headroom and shifting promotional spending towards premium models.",
+          "industry_analysis_en": "Competition is moving from broad price cuts to more selective model- and price-band targeting. Apple's premium portfolio grew in Western Europe, while Samsung concentrated promotions on its flagship range. HONOR and OPPO had less room to repeat last year's promotional gains as component costs rose. Counterpoint expects memory costs may not stabilise until mid-2027, leaving lower-priced segments under continued pressure.",
+          "europe_impact_en": "Counterpoint forecasts European smartphone shipments to fall 14% in 2026 and a further 3% in 2027. Eastern Europe's sharper decline makes entry-level and budget devices, operator subsidies and retail promotions particularly vulnerable in price-sensitive markets such as Poland and Romania. European channel plans should manage low-end inventory carefully and assess the role of trade-ins, instalment financing and targeted flagship promotions.",
+          "watch_signal_en": "Track DRAM and NAND contract prices in the first half of 2027, further cuts to low-priced portfolios, flagship promotion intensity, and divergence in brand shares and channel inventory between Eastern and Western Europe."
         },
         {
           "category": "全球能源／霍尔木兹海峡",
